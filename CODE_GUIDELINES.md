@@ -16,10 +16,7 @@ We use `shadcn-ui` to avoid rewriting common components (in the wrong way).
 
 - **yarn gen-cmp <cmp>**: Add new shadcn-ui component (import shadcn-ui generated stuff from @/components/shadcn-ui/<cmp>)
 
-## Coding
-
-
-### Project structure
+## Project structure
 
 ````
 cypress/e2e/*: e2e tests live here
