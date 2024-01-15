@@ -4,10 +4,19 @@
 
 ### Scripts
 
+#### Code styles
 - **yarn lint**: check code styles issues
 - **yarn format**: reformat using _prettier_
+
+#### tests
 - **yarn test:unit**: Run unit tests (components & functions)
 - **yarn test:e2e**: Run e2e tests (Ensure your dev server is running **yarn dev**)
+
+#### Tailwindcss & shadcn-ui
+
+We use `shadcn-ui` to avoid rewriting common components (in the wrong way).
+
+- **yarn gen-cmp <cmp>**: Add new shadcn-ui component (import shadcn-ui generated stuff from @/components/shadcn-ui/<cmp>)
 
 ## Coding
 
@@ -39,9 +48,3 @@ src/
     pages/ <------------------- entry point for display components like: home/Home.tsx, post/CreatePost.tsx, auth/Login.tsx, auth/Signup.tsx
     main.tsx <----------------- Add router navigation here
 ````
-
-#### Tailwindcss & Shadcn-ui
-
-We use `shadcn-ui` to avoid rewriting common components (in the wrong way).
-
-- **yarn gen-cmp <cmp>**: Add new shadcn-ui component (import shadcn-ui generated stuff from @/components/shadcn-ui/<cmp>)
