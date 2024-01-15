@@ -1,5 +1,3 @@
-# Code guidelines
-
 ## Quality
 
 ### Scripts
